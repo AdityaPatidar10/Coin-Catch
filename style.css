@@ -1,0 +1,35 @@
+* { box-sizing:border-box }
+body {
+  margin:0; background:radial-gradient(ellipse at center,#221e4d,#09091c 76%);
+  color:white; font:bold 16px 'Courier New',monospace;
+  min-height:100svh; display:grid; place-items:center;
+}
+main { width:min(94vw,760px,calc(120svh - 220px)); min-width:min(94vw,360px); padding:14px 0 }
+header,footer {
+  display:flex; align-items:center; background:#171633; padding:12px 4%;
+  border:2px solid #494475; gap:2%;
+}
+header { border-radius:14px 14px 0 0; font-size:clamp(11px,2vw,14px); text-transform:uppercase; color:#b8b3df; letter-spacing:1px }
+header div { flex:1 }
+strong { display:flex; gap:3px; align-items:center; height:24px; font-size:clamp(17px,3vw,23px); margin-top:3px; color:white }
+#score,#record { color:#ffdc51 }
+img,canvas { image-rendering:pixelated }
+#lives img { width:clamp(15px,3vw,23px) }
+button { cursor:pointer; font:inherit; color:white; border:2px solid #5b548e; border-radius:7px; background:#302c57; touch-action:manipulation }
+header button { width:36px; height:36px; font-size:19px }
+button:hover { filter:brightness(1.17) }
+button:disabled { opacity:.45; cursor:default }
+button:focus-visible { outline:3px solid white }
+section { position:relative; background:url(images/night.svg) center/100% 100%; image-rendering:pixelated; border-inline:2px solid #494475 }
+canvas { display:block; width:100%; touch-action:none }
+#menu:not([hidden]) { position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; padding-bottom:8%; text-align:center; text-shadow:0 2px #150c39 }
+#menu.shade { background:#100d32b8 }
+#logo { width:76% }
+h1 { text-transform:uppercase; font-size:clamp(28px,6vw,56px); margin:0; text-shadow:0 4px #7659c5 }
+p { margin:2% 0; font-size:clamp(12px,2.3vw,19px) }
+#play { margin:3% 0 2%; background:#ffcf34; border:3px solid #201033; color:#221338; padding:2% 5%; font-size:clamp(16px,3vw,24px); text-transform:uppercase; box-shadow:inset 0 4px #fff296,0 5px #b75a15,0 8px #201033 }
+#play:active { transform:translateY(3px) }
+footer { border-radius:0 0 14px 14px; justify-content:space-between; font-size:clamp(12px,2vw,17px) }
+span { display:flex; align-items:center; gap:6px }
+footer img { width:clamp(20px,4vw,30px) }
+aside { text-align:center; color:#b6b2d5; font:14px/1.6 Arial,sans-serif; margin-top:14px }

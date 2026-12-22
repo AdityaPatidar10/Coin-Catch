@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coin Catch</title>
+  <link rel="icon" href="images/coin.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="game.js"></script>
+</head>
+<body>
+<main>
+  <header>
+    <div>Score<strong id="score">0000</strong></div>
+    <div>Level<strong id="level">01</strong></div>
+    <div>Lives<strong id="lives"><img src="images/heart.svg" alt=""><img src="images/heart.svg" alt=""><img src="images/heart.svg" alt=""></strong></div>
+    <button id="sound" aria-label="Toggle sound" title="Toggle sound">♫</button>
+    <button id="pause" aria-label="Pause" title="Pause (P)" disabled>Ⅱ</button>
+  </header>
+  <section>
+    <canvas width="720" height="600" aria-label="Catch coins with the basket"></canvas>
+    <div id="menu">
+      <img id="logo" src="images/title.svg" alt="Coin Catch">
+      <h1 hidden></h1>
+      <p id="record"></p>
+      <button id="play">▶ Start game</button>
+      <p id="hint">Catch coins · Dodge bombs</p>
+    </div>
+  </section>
+  <footer>
+    <span><img src="images/coin.svg" alt="Coin">+10</span>
+    <span><img src="images/diamond.svg" alt="Diamond">+50</span>
+    <span><img src="images/bomb.svg" alt="Bomb">−1 life</span>
+    <span><img src="images/heart.svg" alt="Heart">+1 life</span>
+  </footer>
+  <aside>Move with ← →, A / D or drag · P to pause<br>Each missed coin costs one life.</aside>
+</main>
+</body>
+</html>
